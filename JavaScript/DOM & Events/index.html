@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <button onclick="console.log('Clicked');">Click</button>
+    <!-- Here for this div script is on priority -->
+    <div  onmouseover="console.log('You are on it')"; class="pointerCheck">
+        Come inside the Box
+    </div>
+    <p id="access">Hey how are you man!</p>
+    <div id="propertiesEx">
+        <p>Hey, my friend I am from Paragraph</p>
+        <div>
+            <p>O my god I am from the inner Paragraph</p>
+        </div>
+    </div>
+
+    <p class="question1" id="nik"> Hello Javascript! </p>
+
+    <div class="box">
+        <div>
+            <p>I am from Layer 1</p>
+            <div>
+                <p> I am from Layer 2</p>
+                <div>
+                <p> I am from Layer 3</p>
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="moreProperties"> this is from div</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

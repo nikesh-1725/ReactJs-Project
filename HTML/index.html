@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Basics</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <a href="www.google.com">Google</a>
+    <br/>
+    <a href="C:\Users\nikchimu\Desktop\ReactJs\HTML\carrer.html">Carrers</a>
+    <script src="script.js"></script>
+    <p><b>Text Changer</b></p>
+    <p><u>Text Changer</u></p>
+    <p><i>Text Changer</i></p>
+    <hr/>
+    <big>Big Text</big>
+    <hr/>
+    <small>Small text</small>
+    <hr/>
+
+    <p>H<sub>2</sub>O</p>
+
+     <p>A<sup>n</sup>B</p>
+     <hr/>
+
+     <p>Police said the                         messages appeared genuine, prompting the victim to follow up with the individuals for a few days. As she was not familiar with online trading platforms, she allegedly asked her husband to join the group on her behalf, where fraudsters would ‘guide’ her in stock market investments.</p>
+     <pre>Police said the                         messages appeared genuine, prompting the victim to follow up with the individuals for a few days. As she was not familiar with online trading platforms, she allegedly asked her husband to join the group on her behalf, where fraudsters would ‘guide’ her in stock market investments.</pre>
+    
+
+     <!-- Structure of Tags we need to use -->
+        <header>
+            <pre>
+                <p>eduction     projects</p>
+            </pre>
+        </header>
+        <main></main>
+        <footer>Please contact me if needed</footer>
+
+        <!-- Structure of Tags 1 -->
+
+        <header>
+            <h1>My Portfolio</h1>
+        </header>
+        <main>
+            <section>Education : Aurora Engineering College</section>
+            <section>Experience : Sutherland</section>
+            <article>My Story: I acheived what I needed. I am living the best</article>
+            <!-- We use target to open in new tab -->
+            <a href="https://google.com" target="_main"><img src="https://yt3.googleusercontent.com/wjb1KjcaSgzXnqLUMTafDqgppr_LS7-A8sGf9DP1JJThg_Npp4EsiByYk9IPCkofvvD_3hy6dg=s900-c-k-c0x00ffffff-no-rj" alt="Google" height="70px"/></a>
+            <aside> This is an ads...........</aside>
+            <!-- div tag is block element which occupies more space then required and we have also have inline elements like span tag which takes required space -->
+            <div><p>Hello world</p></div>
+            <span>Hey Hi I am from span</span>
+        </main>
+        <footer>Contact me by phone</footer>
+
+
+        <!-- Lists in HTML -->
+        <!-- Lists are used to represent real life list data. -->
+        <!-- We have two lists Ordered List and UnOrdered List -->
+
+        <main>
+            <ul>
+                <li>Apple</li>
+                <ul>
+                    <li>colore: red</li>
+                    <li>Sweet in taste</li>
+                </ul>
+                <li>Mango</li>
+                <li>Banana</li>
+            </ul>
+            <ol>
+                <li>Apple</li>
+                <ol>
+                    <li>colore: red</li>
+                    <li>Sweet in taste</li>
+                </ol>
+                <li>Mango</li>
+                <li>Banana</li>
+            </ol>
+        </main>
+
+        <!-- Tables in the HTML -->
+        <!-- Tables are used to represent real life table data -->
+
+        <!-- We have
+         <tr> used to display table row
+         <td> used to display table data
+         <th> used to display table header  
+          <caption>  in tables 
+            <thead> & <tbody>   -->
+
+         <!-- Example of Table Creation -->
+         
+         <table>
+            <caption>Students Data</caption>
+            <thead>
+            <tr>
+                <th>Name</th>
+                <th>Roll Number</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Nikesh</td>
+                <td>123</td>
+            </tr>
+            </tbody>
+         </table>
+
+         <!-- Here we are using colspan in the table header <th> -->
+<hr/>
+<br/>
+         <table>
+            <caption>Students Data</caption>
+            <thead>
+            <tr>
+                <th colspan="2">Information</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Nikesh</td>
+                <td>123</td>
+            </tr>
+            </tbody>
+         </table>
+
+         <!-- Forms in HTML
+         Forms are used to collect data from the Users
+         Eg- sign up/login/help requests/contact me -->
+         
+         <!-- Action in Form -->
+         <!-- Action attribute is used to define what action needs to be performed when a form is 
+         submitted -->
+
+         <!-- Example <form action="action.php"></form> -->
+<br/>
+<hr/>
+<br/>
+
+         <form action="action.php">
+            <input type="text" placeholder="Type Something here"/>
+            <input type="password" placeholder="password"/>
+            <br/>
+             <hr/>
+             <p><b><u>Feel the difference between both of them.. Touch at the word or point. This shows the difference between labels</b></u></p>
+             <ul>
+            <input type="radio" value="class XI" name="class">Class XI
+            <input type="radio" value="class XII" name="class">Class XII
+            </ul>
+            <hr/>
+            <ul>
+            <label for="101">
+            <input type="radio" value="class XI" name="class" id="101">Class XI
+            </label>
+            <label for="102">
+            <input type="radio" value="class XII" name="class" id="102">Class XII
+            </label>
+            </ul>
+            </form>
+
+            <!-- Class & Id -->
+            <!-- Assign a one color to set of id's and another color to another set of ids with the help of class name -->
+            <div id="id1" class="group1">
+            </div>
+
+            <div id="id2" class="group1"></div>
+
+            <br/>
+            <br/>
+            <hr/>
+            <!-- Example -->
+
+            <form>
+            <ul>
+            <input type="radio" value="class XI" name="class">Class XI
+            <input type="radio" value="class XII" name="class">Class XII
+            </ul>
+            <hr/>
+            <ul>
+            <label for="101">
+            <input type="radio" value="class XI" name="class" id="101">Class XI
+            </label>
+            <label for="102">
+            <input type="radio" value="class XII" name="class" id="102">Class XII
+            </label>
+            </ul>
+            </form>
+</body>
+</html>
+
+
